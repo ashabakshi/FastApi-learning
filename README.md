@@ -247,3 +247,153 @@ It is especially useful in:
 * Real-time applications
 
 FastAPI is faster and more modern than Flask for APIs, while Django is better for complete full-stack web applications. Flutter is completely different because it is used for frontend mobile app development.
+
+# What is HTTP? 🌐
+
+HTTP stands for:
+
+# HyperText Transfer Protocol
+
+It is a communication protocol used between:
+
+* Client 🧑‍💻
+* Server 🖥️
+
+HTTP helps them send and receive data through the internet.
+
+---
+
+# Simple Understanding 🧠
+
+When you open a website or use an API:
+
+1. Client sends request 📤
+2. Server processes request ⚙️
+3. Server sends response 📥
+
+This whole communication happens using HTTP.
+
+---
+
+# In AI/ML/DL Context 🤖
+
+In AI applications:
+
+* Frontend sends data using HTTP
+* FastAPI receives request
+* ML model predicts result
+* Server returns prediction
+
+---
+
+# Real AI Example 🚀
+
+Suppose you made:
+
+* Image classifier
+* Chatbot
+* Spam detector
+* Disease prediction model
+
+User sends input through HTTP request.
+
+Example:
+
+```json id="b9wjjx"
+{
+  "text": "This movie is amazing"
+}
+```
+
+Server returns response:
+
+```json id="h18hwm"
+{
+  "prediction": "Positive"
+}
+```
+
+---
+
+# HTTP Request Methods 🔥
+
+| Method | Work        |
+| ------ | ----------- |
+| GET    | Get data    |
+| POST   | Send data   |
+| PUT    | Update data |
+| DELETE | Delete data |
+
+---
+
+# Mostly Used in FastAPI ⚡
+
+## GET Request
+
+Used to fetch data.
+
+```python id="zd5tt9"
+@app.get("/")
+def home():
+    return {"message": "Hello"}
+```
+
+---
+
+## POST Request
+
+Used to send data to ML model.
+
+```python id="nn75u4"
+@app.post("/predict")
+def predict(data: dict):
+    return {"prediction": "Positive"}
+```
+
+---
+
+# HTTP Status Codes 📡
+
+| Code | Meaning         |
+| ---- | --------------- |
+| 200  | Success ✅       |
+| 404  | Not Found ❌     |
+| 500  | Server Error ⚠️ |
+
+---
+
+# HTTP Flow in FastAPI 🚀
+
+```text
+User → HTTP Request → FastAPI Server → ML Model → Response
+```
+
+---
+
+# Why HTTP is Important in AI/ML? 🤖
+
+HTTP helps to:
+
+* Connect frontend with backend
+* Deploy ML models
+* Create APIs
+* Send predictions online
+* Build chatbots and AI apps
+
+Without HTTP, frontend and backend cannot communicate properly.
+
+---
+
+# Example of Real Workflow 🌍
+
+```text
+Mobile App 📱
+      ↓
+HTTP Request 🌐
+      ↓
+FastAPI Backend ⚡
+      ↓
+Machine Learning Model 🤖
+      ↓
+Prediction Returned 📤
+```
